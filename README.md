@@ -1,5 +1,4 @@
-# ieee754-decimal-to-fp32-converter
-Synthesizable Verilog RTL for converting signed decimal fixed-point inputs into IEEE-754 binary32, with self-checking testbenches and FPGA implementation results.
+
 # IEEE-754 Binary32 Decimal-to-Floating-Point Conversion Engine
 
 A synthesizable Verilog RTL implementation of a hardware engine that converts signed decimal fixed-point inputs into IEEE-754 single-precision (binary32) floating-point representations.
