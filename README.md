@@ -9,9 +9,9 @@ The project explores arithmetic datapath design, iterative normalization, fracti
 
 The input decimal value is represented as:
 
-\[
-X=S\times10^K
-\]
+$$
+X = S \times 10^K
+$$
 
 Where:
 - `S`: Signed 32-bit decimal significand.
@@ -138,6 +138,17 @@ ieee754-decimal-to-fp32-converter/
 - Spartan-7 FPGA
 - Digital Arithmetic and Datapath Design
 - RTL Simulation and FPGA Timing Analysis
+
+  
+[Architecture Diagram](docs/Decimal-to-FP32%20Conversion%20Pipeline.png)
+
+[Microarchitecture PDF](docs/IEEE.pdf)
+
+[Microarchitecture DOCX](docs/IEEE.docx)
+
+![Timing Summary](results/timing_summary.png)
+
+![Resource Utilization](results/postrouteutilizationsummary.png)
 
 ## Future Scope
 
