@@ -138,17 +138,26 @@ ieee754-decimal-to-fp32-converter/
 - Spartan-7 FPGA
 - Digital Arithmetic and Datapath Design
 - RTL Simulation and FPGA Timing Analysis
+## Architecture Documentation
 
+- [Datapath Architecture Diagram](docs/Decimal-to-FP32%20Conversion%20Pipeline.png)
+- [Microarchitecture Design Document (PDF)](docs/IEEE.pdf)
+- [Editable Microarchitecture Document (DOCX)](docs/IEEE.docx)
+
+## FPGA Implementation Results
+
+**Target:** Spartan-7 `xc7s50fgga484-1`  
+**Tool:** AMD Xilinx Vivado 2025.2  
+**Target Frequency:** 100 MHz
+
+### Post-Route Timing Summary
+
+<img src="results/timing_summary.png" width="800">
+
+### Post-Route Resource Utilization
+
+<img src="results/postrouteutilizationsummary.png" width="800">
   
-[Architecture Diagram](docs/Decimal-to-FP32%20Conversion%20Pipeline.png)
-
-[Microarchitecture PDF](docs/IEEE.pdf)
-
-[Microarchitecture DOCX](docs/IEEE.docx)
-
-![Timing Summary](results/timing_summary.png)
-
-![Resource Utilization](results/postrouteutilizationsummary.png)
 
 ## Future Scope
 
